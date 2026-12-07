@@ -1,0 +1,11 @@
+{
+    "test_id":"TC_001",
+    "title":"Verify login with valid credentials",
+    "steps": [
+        "Open login screen",
+        "Enter valid username",
+        "Enter valid password",
+        "Tap Login Button"
+    ],
+    "expected_result": "User should successfully log in"
+}
